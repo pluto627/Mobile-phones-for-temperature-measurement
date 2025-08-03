@@ -1,4 +1,4 @@
-# 体温监测应用 (Temperature Monitor)
+# 用iPhone 测量心跳 Measure heart rate using an iPhone 
 
 一个基于iOS的体温监测应用，使用相机和心率检测技术来监测用户的身体状况。
 
