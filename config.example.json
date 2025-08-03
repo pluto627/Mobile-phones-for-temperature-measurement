@@ -1,0 +1,14 @@
+{
+  "api_keys": {
+    "example_service": "YOUR_API_KEY_HERE",
+    "another_service": "YOUR_SECRET_KEY_HERE"
+  },
+  "endpoints": {
+    "base_url": "https://api.example.com",
+    "version": "v1"
+  },
+  "settings": {
+    "debug_mode": false,
+    "timeout": 30
+  }
+} 

@@ -90,4 +90,21 @@ fastlane/test_output
 iOSInjectionProject/
 
 # macOS
-.DS_Store 
+.DS_Store
+
+# Sensitive Information
+*.env
+.env
+.env.local
+.env.production
+.env.development
+config.json
+secrets.json
+api_keys.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.cer
+*.crt 
